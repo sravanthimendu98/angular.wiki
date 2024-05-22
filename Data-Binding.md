@@ -1,0 +1,1 @@
+Data binding in Angular is essentially a way to establish a connection between the application's data and the UI components. 
