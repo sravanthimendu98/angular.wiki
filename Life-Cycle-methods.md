@@ -77,6 +77,19 @@ Respond after Angular checks the component's views and child views.
 Perform cleanup such as unsubscribing from observables, detaching event handlers, and other cleanup tasks to avoid memory leaks.
 
 
+**Summary of Common Usage**
+
+**Initialization (ngOnInit):** Most frequently used for component setup and data fetching.
+
+**Input Changes (ngOnChanges): **Essential for responding to changes in input properties.
+
+**Cleanup (ngOnDestroy): **Critical for cleaning up resources to prevent memory leaks.
+
+**DOM Initialization (ngAfterViewInit)**: Important for operations that need to interact with the DOM after it’s fully initialized.
+
+**Custom Change Detection (ngDoCheck)**: Less common but useful for specific custom change detection scenarios.
+
+
 
 
 
