@@ -77,7 +77,7 @@ Respond after Angular checks the component's views and child views.
 Perform cleanup such as unsubscribing from observables, detaching event handlers, and other cleanup tasks to avoid memory leaks.
 
 
-**Summary of Common Usage**
+### Summary of Common Usage
 
 **Initialization (ngOnInit):** Most frequently used for component setup and data fetching.
 
