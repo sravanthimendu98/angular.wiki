@@ -11,7 +11,7 @@ https://www.youtube.com/watch?v=0KWQLFI8mFE
 7. ngAfterVireChecked
 8. ngOnDestroy
 
-**ngOnChanges():** will be called only when a child component receives a value from parent component using @input decorator.
+ **ngOnChanges():** will be called only when a child component receives a value from parent component using @input decorator.
 
 **Purpose**: Invoked when any data-bound property of a directive changes.
 
