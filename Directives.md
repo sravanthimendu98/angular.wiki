@@ -14,11 +14,11 @@ The ***ngSwitchDefault** directive displays content when no cases match the valu
 
 ### Attribute Directives:
 
-ngClass
+**ngClass** : Add/remove styles based on property.
 
-ngStyle
+**ngStyle** : apply inline styles
 
-ngModel
+**ngModel** : used for two-way data binding.
 
 ### Component Directives:
 
