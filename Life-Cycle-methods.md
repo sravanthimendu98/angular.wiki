@@ -8,7 +8,7 @@ https://www.youtube.com/watch?v=0KWQLFI8mFE
 4. ngAfterContentInit
 5. ngAfterContentChecked
 6. ngAfterViewInit
-7. ngAfterVireChecked
+7. ngAfterViewChecked
 8. ngOnDestroy
 
  **ngOnChanges():** will be called only when a child component receives a value from parent component using @input decorator.
