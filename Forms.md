@@ -52,8 +52,6 @@ In Angular, handling forms can be done more explicitly and programmatically with
 
 * More component code and less HTML markup
 
-* Reactive transformations can be made possible such as:
-
 * Handling an event based on a debounce time
 
 * Handling events when the components are distinct until changed
