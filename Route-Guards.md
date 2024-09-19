@@ -31,5 +31,13 @@ This guard works when we are navigating away from a component. It is often used 
 
 ![image](https://github.com/user-attachments/assets/4533ed31-fbc4-463d-bf17-f4ce5cb550f0)
 
+**Resolve**
+
+A Resolve guard fetches data before navigation completes. The data can be used to populate route parameters.
+
+**CanLoad**
+
+CanLoad checks if a module should be lazy-loaded or not. This is important if you want to prevent unauthorized users from downloading parts of your application.
+
 
 
