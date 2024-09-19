@@ -19,4 +19,17 @@ The CanActivate guard checks whether a route can be activated. This is useful fo
 ![image](https://github.com/user-attachments/assets/cd2dc506-727a-444d-9692-f311a3598327)
 
 
+**CanActivateChild**
+
+Similar to CanActivate, but it works on child routes. Useful for feature modules with multiple child routes.
+
+![image](https://github.com/user-attachments/assets/4d7ece1e-4d9c-4e26-b646-21a763480974)
+
+**CanDeactivate**
+
+This guard works when we are navigating away from a component. It is often used to warn the user about unsaved changes.
+
+![image](https://github.com/user-attachments/assets/4533ed31-fbc4-463d-bf17-f4ce5cb550f0)
+
+
 
