@@ -1,0 +1,1 @@
+HttpClient in angular is used to perform HTTP requests and handle the response received from the server.
