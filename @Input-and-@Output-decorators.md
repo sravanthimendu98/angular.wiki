@@ -1,5 +1,10 @@
 https://www.javatpoint.com/angular-decorators
 
+* **Class decorators**, such as @Component and @NgModule
+* **Property decorators** for properties inside classes, such as @Input and @Output
+* **Method decorators** for methods inside classes, such as @HostListener
+* **Parameter decorators** for parameters inside class constructors, such as @Inject
+
 **@Input** and **@Output** : allow Angular to share data between the parent context and child directives or components. An @Input property is writable while an @Output property is observable.
 
 ### @Input and @Output are independent:
