@@ -9,6 +9,7 @@ In Angular, a guard is a script that runs before certain stages of route navigat
 * CanDeactivate
 * Resolve
 * CanLoad
+* CanMatch
 
 Command to create Guard: **$ ng generate guard auth**
 
@@ -38,6 +39,10 @@ A Resolve guard fetches data before navigation completes. The data can be used t
 **CanLoad**
 
 CanLoad checks if a module should be lazy-loaded or not. This is important if you want to prevent unauthorized users from downloading parts of your application.
+
+**CanMatch** checks with the url pattern.
+
+
 
 
 
